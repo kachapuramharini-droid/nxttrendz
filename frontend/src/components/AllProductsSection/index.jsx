@@ -261,6 +261,7 @@ const AllProductsSection = () => {
         clearFilters={clearFilters}
       />
       {renderProductsList()}
+      <p> A new update in the code</p>
     </div>
   )
 }
