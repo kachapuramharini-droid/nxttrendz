@@ -36,6 +36,7 @@ CSRF_TRUSTED_ORIGINS = [
 # Tell the browser which origins are allowed to read our responses (CORS).
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
+    "http://54.79.221.97:3000"
 ]
 
 
